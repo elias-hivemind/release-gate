@@ -4,6 +4,8 @@ A fail-closed release gate: one small Python script that decides whether a
 directory of release artifacts is fit to publish — and refuses, loudly and
 with an itemized reason, when anything is off.
 
+▶ Explainer video + post copy: [EXPLAINER.md](explainer/EXPLAINER.md)
+
 ## What it does
 
 Given a directory containing a release (binaries, archives, installers —
